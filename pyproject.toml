@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hellocopr"
+version = "1.0.0"
+description = "A trivial program to show packaging with tito and Copr"
+
+[project.scripts]
+hellocopr = "hellocopr.hellocopr:main"
