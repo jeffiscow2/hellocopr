@@ -4,9 +4,9 @@ Release:        1%{?dist}
 Summary:        A trivial program to show packaging with tito and Copr
 
 License:        MIT
-URL:            https://github.com/<github_username>/hellocopr
+URL:            https://github.com/jeffiscow2/hellocopr
 # Sources can be obtained by
-# git clone https://github.com/<github_username>/hellocopr
+# git clone https://github.com/jeffiscow2/hellocopr
 # cd hellocopr
 # tito build --tgz
 Source0:        %{name}-%{version}.tar.gz
@@ -34,6 +34,7 @@ It shows how to package software with tito and build it in Copr.
 %files -f %{pyproject_files}
 %{_bindir}/hellocopr
 
-%changelog* Sun Dec 13 2026 jeffiscow <jeffiscow@jeffiscow.xyz>
+%changelog
+* Sun Dec 13 2026 jeffiscow <jeffiscow@jeffiscow.xyz> - 1.0.0-1
 - new package built with tito
 
