@@ -1,6 +1,6 @@
 Name:           hellocopr
-Version:        1.0.0
-Release:        1%{?dist}
+Version:        0.0.0
+Release:        0%{?dist}
 Summary:        A trivial program to show packaging with tito and Copr
 
 License:        MIT
@@ -35,6 +35,3 @@ It shows how to package software with tito and build it in Copr.
 %{_bindir}/hellocopr
 
 %changelog
-* Sun Dec 13 2026 jeffiscow <jeffiscow@jeffiscow.xyz> - 1.0.0-1
-- new package built with tito
-
